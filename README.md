@@ -29,3 +29,6 @@ The goal of this project is to help businesses identify customers likely to leav
 - synthetic_customer_churn_100k.csv
 - Excel analysis file
 - Tableau visualization
+
+## Author
+Atena Rayson
